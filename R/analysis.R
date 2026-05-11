@@ -1,0 +1,7 @@
+source("R/utils.R")
+source("R/analysis_matrix.R")
+source("R/analysis_linear_algebra.R")
+source("R/analysis_eigenvalues.R")
+source("R/analysis_patterns_special.R")
+source("R/analysis_dynamics.R")
+source("R/analysis_recursive.R")

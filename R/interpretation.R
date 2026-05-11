@@ -1,0 +1,6 @@
+source("R/analysis.R")
+source("R/judgment_matrix.R")
+source("R/judgment_eigenvalues.R")
+source("R/judgment_dynamics.R")
+source("R/output_dumps.R")
+source("R/output_judgment.R")
